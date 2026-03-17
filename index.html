@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Interactive Animal Reveal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Welcome to the Interactive Reveal What’s that Animal UI</h1>
+
+<p>Click on the buttons below to reveal the animal images</p>
+
+
+<div class="animals">
+
+    <!-- CAT -->
+    <div class="animal-box">
+
+        <div id="catDisplay" class="hidden">
+            <img src="images/tabby-cat.jpg" alt="cat">
+            <button class="hideBtn" onclick="hideAnimal('cat')">Hide Result</button>
+        </div>
+
+        <button id="catBtn" onclick="revealAnimal('cat')">
+            Reveal a CAT
+        </button>
+
+    </div>
+
+
+    <!-- DOG -->
+    <div class="animal-box">
+
+        <div id="dogDisplay" class="hidden">
+            <img src="images/dog.jpg" alt="dog">
+            <button class="hideBtn" onclick="hideAnimal('dog')">Hide Result</button>
+        </div>
+
+        <button id="dogBtn" onclick="revealAnimal('dog')">
+            Reveal a DOG
+        </button>
+
+    </div>
+
+
+    <!-- COW -->
+    <div class="animal-box">
+
+        <div id="cowDisplay" class="hidden">
+            <img src="images/cow.jpg" alt="cow">
+            <button class="hideBtn" onclick="hideAnimal('cow')">Hide Result</button>
+        </div>
+
+        <button id="cowBtn" onclick="revealAnimal('cow')">
+            Reveal a COW
+        </button>
+
+    </div>
+
+</div>
+
+
+<div class="bottomControls">
+
+<button onclick="resetZoo()">Reset Zoo</button>
+
+<h3 id="counter">Animals on Screen: 0</h3>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

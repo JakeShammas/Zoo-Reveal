@@ -1,0 +1,48 @@
+body{
+    font-family: Arial;
+    text-align:center;
+    background:#f5f5f5;
+}
+
+.container{
+    border:2px solid orange;
+    padding:20px;
+}
+
+.animals{
+    display:flex;
+    justify-content:space-around;
+    margin-top:30px;
+}
+
+.animal-box{
+    border:2px solid orange;
+    padding:20px;
+    width:200px;
+}
+
+img{
+    width:150px;
+    margin-bottom:10px;
+}
+
+.hidden{
+    display:none;
+}
+
+.hideBtn{
+    background:#5b8bb2;
+    color:white;
+    border:none;
+    padding:8px;
+}
+
+.activeBtn{
+    background:green;
+    border-radius:10px;
+    color:white;
+}
+
+.bottomControls{
+    margin-top:40px;
+}
